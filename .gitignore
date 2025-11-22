@@ -1,0 +1,11 @@
+# 忽略嵌套的git仓库
+ml-llvm-project-mlbridge-lib/MLCompilerBridge/
+
+# 其他可能的忽略项
+*.log
+results/
+target/
+.DS_Store
+*.swp
+*.swo
+*~

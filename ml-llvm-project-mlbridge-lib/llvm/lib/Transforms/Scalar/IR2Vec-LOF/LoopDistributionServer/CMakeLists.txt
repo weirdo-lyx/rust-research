@@ -1,0 +1,10 @@
+add_llvm_library(LLVMLoopDistributionServer STATIC LoopDistributionServer.cpp
+
+LINK_COMPONENTS
+# gRPC
+DEPENDS
+intrinsics_gen
+LLVMMLBridge
+)
+
+target_link_libraries(LLVMLoopDistributionServer PUBLIC LLVMMLBridge)
